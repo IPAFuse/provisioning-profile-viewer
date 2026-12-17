@@ -1,0 +1,16 @@
+{
+  "name": "@ipafuse/provisioning-profile-viewer",
+  "version": "0.1.0",
+  "description": "Read an Apple provisioning profile (.mobileprovision / .provisionprofile, or embedded in an .ipa) in the browser without uploading it.",
+  "type": "module",
+  "main": "dist/provisioning-profile-viewer.js",
+  "files": ["dist", "src", "index.html", "README.md", "LICENSE", "SECURITY.md"],
+  "license": "MIT",
+  "homepage": "https://ipafuse.com/en/tools/provisioning-profile-viewer",
+  "keywords": ["mobileprovision", "provisioning-profile", "ios", "apple", "plist", "cms"],
+  "dependencies": {
+    "asn1js": "^3.0.6",
+    "jszip": "^3.10.1",
+    "pkijs": "^3.4.0"
+  }
+}
